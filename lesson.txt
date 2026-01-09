@@ -1,0 +1,9 @@
+Expensive , Cheap , Rating
+
+Aggregate & Annotate Rating
+
+Admin => Jazzmin , Baton
+
+adminsortable=> Youtube play list order
+
+Inlines => StacedInline , TabularInline

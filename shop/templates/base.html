@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>n63 Shop</title>
+</head>
+<body>
+  {% if user.is_authenticated %}
+    <p>Xush kelibsiz, {{ user.username }} | <a href="{% url 'logout' %}">Chiqish</a></p>
+  {% else %}
+    <p><a href="{% url 'login' %}">Kirish</a> | <a href="{% url 'register' %}">Ro'yxatdan o'tish</a></p>
+  {% endif %}
+
+  <hr>
+  {% block content %}{% endblock %}
+</body>
+</html>
